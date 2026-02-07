@@ -1,0 +1,81 @@
+/* Reset básico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo general */
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6fb1fc, #4364f7, #0052d4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Tarjeta principal */
+.contenedor{
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Título */
+.contenedor h1{
+    color: #0052d4;
+    margin-bottom: 15px;
+}
+
+/* Texto */
+.contenedor p{
+    color: #333;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* Resultado */
+.resultado{
+    margin-top: 20px;
+    padding: 15px;
+    background: #f0f4ff;
+    border-radius: 10px;
+    color: #0052d4;
+    font-weight: bold;
+}
+
+/* boton de reiniciar  */
+.boton-reiniciar {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #0052d4;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.boton-reiniciar:hover {
+    background-color: #4364f7;
+}
+
+
+/* SweetAlert2 personalizado */
+.swal2-popup{
+    border-radius: 15px;
+}
+
+.swal2-title{
+    color: #0052d4;
+}
+
+.swal2-confirm{
+    background-color: #0052d4 !important;
+}
